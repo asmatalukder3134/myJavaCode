@@ -60,6 +60,7 @@ public class AllCodeForJava {
 		// 24.REVERSE INT
 
 		// 25.SUM OF INT
+	// 25.SUM OF INT  
 
 		// 26.PRESENCE OF VOWEL IN STRING
 
